@@ -62,7 +62,6 @@ Kestra's syntax themes, published as <code>@kestra-io/plumage</code>: one palett
 | Area | Shipped | Merged |
 |:--|:--|--:|
 | `flows` | [Switch between flows from the breadcrumb](https://github.com/kestra-io/kestra/pull/23192) | Nov 26 |
-| `design-system` | [Pebble variables in their own color](https://github.com/kestra-io/kestra/pull/22932) | Nov 19 |
 <!-- SHIPPED:END -->
 
 ## Tools
